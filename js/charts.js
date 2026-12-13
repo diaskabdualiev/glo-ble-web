@@ -4,11 +4,11 @@
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const r1 = (n) => Math.round(n * 10) / 10;
 
-/** Nice upper bound for an axis: 1, 2, 2.5, 5, 10 × 10^k. */
+/** Nice upper bound for an axis: 1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10 × 10^k (little wasted headroom). */
 export function niceMax(v) {
   if (!(v > 0)) return 1;
   const p = 10 ** Math.floor(Math.log10(v));
-  for (const m of [1, 2, 2.5, 5, 10]) if (v <= m * p) return m * p;
+  for (const m of [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (v <= m * p) return m * p;
   return 10 * p;
 }
 
@@ -57,7 +57,10 @@ export function barChart(opts) {
     }
     const lbl = labels[i];
     const isLast = i === n - 1;
-    if (lbl != null && lbl !== '' && (i % step === 0 || (isLast && step > 1 && (n - 1) % step >= step / 2))) {
+    // regular labels every `step` bars; the last bar (usually "now") always gets its label,
+    // and a regular label too close to it is dropped so the two never collide
+    const regular = i % step === 0 && (isLast || n - 1 - i >= Math.max(1, step * 0.8));
+    if (lbl != null && lbl !== '' && (regular || isLast)) {
       s += `<text class="lbl${i === highlight ? ' hl' : ''}" x="${r1(x + bw / 2)}" y="${height - 4}" text-anchor="middle">${esc(lbl)}</text>`;
     }
   });

@@ -336,6 +336,19 @@ const ru = {
   'err2p.814': 'кейс: ресурс батареи исчерпан',
   'err2p.815': 'кейс: напряжение выше нормы при зарядке',
   'err.unknown': 'код {n}',
+
+  'chart.rhythm': 'Ритм дня',
+  'chart.needDays': 'Появится, когда наберётся хотя бы один полный день — переключи на «Неделю».',
+  'unit.min': 'мин',
+  'unit.minutes': 'минуты',
+  'mode.other': 'другой режим',
+  'sessions.count': { one: '{n} сессия', few: '{n} сессии', many: '{n} сессий', other: '{n} сессии' },
+  'device.pickOne': 'Выбери вкладку устройства, чтобы увидеть заряд и настройки.',
+  'device.lastSeenL': 'Последнее подключение',
+  'settings.clock.note': 'Записи, сделанные до этого, сохраняют время, посчитанное по поправке.',
+  'settings.led.desc': 'Как в приложении: от {min} до {max}%.',
+  'settings.untested': 'Формат записи сверен с кодом официального SDK и тестами; на живом glo эти настройки пока не проверялись.',
+  'data.forget.ok': 'Удалить',
 };
 
 const en = {
@@ -673,6 +686,19 @@ const en = {
   'err2p.814': 'case: battery worn out',
   'err2p.815': 'case: voltage too high while charging',
   'err.unknown': 'code {n}',
+
+  'chart.rhythm': 'Daily rhythm',
+  'chart.needDays': 'Shows up once there is at least one full day of data — switch to “Week”.',
+  'unit.min': 'min',
+  'unit.minutes': 'minutes',
+  'mode.other': 'other mode',
+  'sessions.count': { one: '{n} session', other: '{n} sessions' },
+  'device.pickOne': 'Pick a device tab to see its battery and settings.',
+  'device.lastSeenL': 'Last connected',
+  'settings.clock.note': 'Records made before keep the time computed from the clock correction.',
+  'settings.led.desc': 'Same range as the app: {min} to {max}%.',
+  'settings.untested': 'The write format is checked against the official SDK code and unit tests; these settings have not been tried on a real glo yet.',
+  'data.forget.ok': 'Remove',
 };
 
 export const DICTS = { ru, en };

@@ -70,6 +70,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .banner {
   margin: 10px 12px 0;
+  max-width: 1216px;
   padding: 9px 12px;
   border-radius: var(--radius-s);
   background: rgba(106, 168, 255, .12);
@@ -92,10 +93,10 @@ main > .card, main > .tabs { margin-bottom: var(--gap); }
 }
 @media (min-width: 1000px) {
   main { padding: 18px 20px; }
+  .banner { margin: 14px auto 0; width: calc(100% - 40px); }
   .layout { display: grid; grid-template-columns: minmax(0, 1fr) 370px; align-items: start; gap: 16px; }
   .col-main, .col-side { gap: 16px; }
   .grid2 { gap: 16px; }
-  .col-side { position: sticky; top: 70px; max-height: calc(100vh - 84px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 4px; }
 }
 
 /* ---------------------------------------------------------------- footer */

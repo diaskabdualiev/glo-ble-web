@@ -15,7 +15,7 @@ export function renderTop() {
   $('btnLang').setAttribute('aria-label', getLang() === 'ru' ? 'Switch to English' : 'Переключить на русский');
   const banner = $('demoBanner');
   banner.hidden = !S.demo;
-  if (S.demo) setHTML(banner, html`<span>${t('demo.banner')}</span><button type="button" class="btn small" data-action="demo">${t('menu.demoExit')}</button>`);
+  if (S.demo) setHTML(banner, html`<span>${t('demo.banner')}</span>`);
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
   $('footPrivacy').textContent = t('footer.privacy');
   $('footDisclaimer').textContent = t('footer.disclaimer');
