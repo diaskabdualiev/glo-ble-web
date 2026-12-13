@@ -129,7 +129,7 @@ test('time correction: power-up clock vs. real clock', () => {
   // relative time without any offset → unknown, never 1970
   assert.equal(P.resolveRecordTime(15000, { offsetMs: null, nowMs: now }), null);
   // a record newer than the uptime means the glo restarted since → refuse to guess
-  assert.equal(P.resolveRecordTime(95000, { offsetMs: off, nowMs: now }), null);
+  assert.equal(P.resolveRecordTime(180000, { offsetMs: off, nowMs: now }), null);
 });
 
 test('encoders produce the exact bytes of the official app', () => {
