@@ -1,0 +1,18 @@
+{
+  "description": "One sync from a single-body glo (family 0205) whose clock was never set: notifications on 060A in order. Byte layout as seen on a real device; all values (serial, times, durations, temperatures) are synthetic.",
+  "family": "0205",
+  "clock": "0002a3b2",
+  "deviceInfo": "0500000200065445535430303030303030303030414204",
+  "battery": "3a0009",
+  "status": "000001",
+  "lock": "00",
+  "countRead": "0004",
+  "notifications": [
+    "fffffffe00000004",
+    "00000001 00003a98 0122 0000 00 00 012b 001f 01",
+    "00000002 00023f28 00f6 0000 01 00 013c 0022 01",
+    "00000003 000248f0 012c 0000 00 00 0128 0021 01",
+    "00000004 00025a20 0021 0001 00 00 00c8 0020 01",
+    "fffffffd"
+  ]
+}

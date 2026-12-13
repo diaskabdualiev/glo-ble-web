@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0f11">
+<meta name="description" content="Read session records from a glo heated tobacco device over Web Bluetooth and see your own statistics. Open source, no server, data stays in your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>glo stats — Web Bluetooth</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="icons/icon.svg" alt="" width="30" height="30">
+    <div><b data-i18n="app.title">glo stats</b><small data-i18n="app.tagline"></small></div>
+  </div>
+  <div class="top-actions">
+    <button type="button" class="chip" id="btnDemo" data-action="demo">Demo</button>
+    <button type="button" class="chip" id="btnLang" data-action="lang" aria-label="Language">RU</button>
+  </div>
+</header>
+
+<div id="demoBanner" class="banner" hidden></div>
+
+<main>
+  <section id="connectCard" class="card connect" aria-live="polite"></section>
+  <nav id="tabs" class="tabs" aria-label="Devices"></nav>
+
+  <div class="layout">
+    <div class="col-main">
+      <div id="periods" class="seg" role="tablist"></div>
+      <section id="hero" class="card hero"></section>
+      <section id="chartMain" class="card"></section>
+      <section id="chartContext" class="card"></section>
+      <div class="grid2">
+        <section id="cardHours" class="card"></section>
+        <section id="cardWeekdays" class="card"></section>
+      </div>
+      <div class="grid2">
+        <section id="cardDurations" class="card"></section>
+        <section id="cardModes" class="card"></section>
+      </div>
+      <div class="grid2">
+        <section id="cardBreaks" class="card"></section>
+        <section id="cardInterrupted" class="card"></section>
+      </div>
+      <section id="cardSessions" class="card"></section>
+    </div>
+    <aside class="col-side">
+      <section id="cardDevice" class="card"></section>
+      <section id="cardSettings" class="card"></section>
+      <section id="cardData" class="card"></section>
+      <section id="cardLog" class="card"></section>
+    </aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <p id="footPrivacy"></p>
+  <p id="footDisclaimer" class="fine"></p>
+  <p class="links"><a id="lnkSource" href="https://github.com/diaskabdualiev/glo-ble-web" rel="noopener">Source</a> · <a id="lnkProtocol" href="https://github.com/diaskabdualiev/glo-ble-web/blob/main/docs/PROTOCOL.md" rel="noopener">Protocol</a> · MIT</p>
+</footer>
+
+<dialog id="confirmDlg" class="dlg">
+  <form method="dialog">
+    <h3 id="confirmTitle"></h3>
+    <p id="confirmWhat" class="dlg-what"></p>
+    <p id="confirmBytes" class="mono fine"></p>
+    <p id="confirmNote" class="fine"></p>
+    <div class="dlg-actions">
+      <button value="cancel" class="btn" id="confirmCancel">Cancel</button>
+      <button value="ok" class="btn primary" id="confirmOk">OK</button>
+    </div>
+  </form>
+</dialog>
+
+<input type="file" id="fileImport" accept=".json,.csv,application/json,text/csv" hidden>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript><p class="card">This page needs JavaScript.</p></noscript>
+</body>
+</html>
