@@ -129,3 +129,4 @@
   background: var(--bg2); border: 1px solid var(--line);
   font: 11.5px/1.45 var(--mono); color: #c9ced6; white-space: pre-wrap; word-break: break-all;
 }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
