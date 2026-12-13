@@ -5,3 +5,4 @@ node_modules/
 glo-stats-*.json
 glo-stats-*.csv
 logs/
+.openclaw/
