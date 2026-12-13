@@ -107,12 +107,12 @@ try {
     expect(await evaluate("!!document.querySelector('#cardSettings .switch, #cardSettings [data-action=\"set-clock\"]')"), `[${lang}] settings are offered in demo`);
     expect(await evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), `[${lang}] no horizontal overflow at 412 px`);
     await shot(`phone-${lang}-hero`, { clipSel: ['.top', '#connectCard', '#periods', '#hero', '#chartMain'] });
+    await evaluate("document.querySelector('[data-period=\"month\"]').click()");
+    await sleep(500);
+    await shot(`phone-${lang}-month`, { clipSel: ['#periods', '#hero', '#chartMain', '#chartContext'] });
+    await shot(`phone-${lang}-stats`, { clipSel: ['#cardHours', '#cardWeekdays', '#cardDurations', '#cardModes', '#cardBreaks', '#cardInterrupted'] });
+    await shot(`phone-${lang}-device`, { clipSel: ['#cardDevice', '#cardSettings'] });
     if (lang === 'en') {
-      await evaluate("document.querySelector('[data-period=\"month\"]').click()");
-      await sleep(500);
-      await shot('phone-en-month', { clipSel: ['#periods', '#hero', '#chartMain', '#chartContext'] });
-      await shot('phone-en-stats', { clipSel: ['#cardHours', '#cardWeekdays', '#cardDurations', '#cardModes', '#cardBreaks', '#cardInterrupted'] });
-      await shot('phone-en-device', { clipSel: ['#cardDevice', '#cardSettings'] });
       // a settings write in demo: confirm dialog opens, OK writes, read-back verifies
       await evaluate("document.querySelector('#cardSettings [data-action=\"set-clock\"]').click()");
       await sleep(300);

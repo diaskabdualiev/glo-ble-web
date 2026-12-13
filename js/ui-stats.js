@@ -89,7 +89,7 @@ export function renderMainChart(ctx) {
       title: `${I.fmtTime(r.real)} · ${I.fmtSec(r.dur)} · ${r.exit === 0 ? (r.mode === 1 ? m1 : m0) : I.exitName(r.exit)}`,
     }));
     const tl = timeline({ items, width: w, nowMinute: minuteOfDay(st.now) });
-    const bars = barChart({ values: s.values, labels: labels.map((l, i) => (i % 3 === 0 ? l : '')), titles, width: w, height: 130, highlight: s.current, aria: t('chart.byHourToday') });
+    const bars = barChart({ values: s.values, labels: labels.map((l, i) => (i % 3 === 0 ? l : '')), titles, width: w, height: 104, highlight: s.current, aria: t('chart.byHourToday') });
     setHTML(el, html`${cardHead(t('chart.timeline'), t('sticks', { n: st.total }))}
       <div class="chart-wrap">${raw(tl)}</div>
       <div class="legend"><span><i class="sw-standard"></i>${m0}</span><span><i class="sw-boost"></i>${m1}</span><span><i class="sw-int"></i>${t('chart.legend.interrupted')}</span></div>
