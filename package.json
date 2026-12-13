@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/diaskabdualiev/glo-ble-web.git" },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test 'test/*.test.mjs'",
     "smoke": "node tools/smoke.mjs"
   },
   "engines": { "node": ">=22" }

@@ -113,7 +113,7 @@ the byte patterns listed in [docs/PROTOCOL.md](docs/PROTOCOL.md); `test/safety.t
 ## For developers
 
 ```
-node --test test/                 # unit tests, no dependencies (Node 22+)
+node --test 'test/*.test.mjs'                 # unit tests, no dependencies (Node 22+)
 python3 -m http.server 8099       # any static server
 node tools/smoke.mjs http://127.0.0.1:8099/ docs/screenshots   # headless Chrome smoke test + screenshots
 ```
