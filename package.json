@@ -1,0 +1,14 @@
+{
+  "name": "glo-ble-web",
+  "version": "1.0.0",
+  "description": "Read session records from a glo heated tobacco device over Web Bluetooth and see your own statistics. Static site, no dependencies, data stays in the browser.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/diaskabdualiev/glo-ble-web.git" },
+  "scripts": {
+    "test": "node --test test/",
+    "smoke": "node tools/smoke.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

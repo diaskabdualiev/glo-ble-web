@@ -107,7 +107,6 @@ try {
     expect(await evaluate("!!document.querySelector('#cardSettings .switch, #cardSettings [data-action=\"set-clock\"]')"), `[${lang}] settings are offered in demo`);
     expect(await evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), `[${lang}] no horizontal overflow at 412 px`);
     await shot(`phone-${lang}-hero`, { clipSel: ['.top', '#connectCard', '#periods', '#hero', '#chartMain'] });
-    await shot(`phone-${lang}-full`, { full: true });
     if (lang === 'en') {
       await evaluate("document.querySelector('[data-period=\"month\"]').click()");
       await sleep(500);
@@ -129,7 +128,6 @@ try {
     await sleep(500);
     expect(await evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), `[${lang}] no horizontal overflow at 1280 px`);
     await shot(`desktop-${lang}`);
-    await shot(`desktop-${lang}-full`, { full: true });
   }
 } finally {
   for (const p of problems) console.log(`  PROBLEM ${p}`);

@@ -43,7 +43,7 @@
 
 /* ---------------------------------------------------------------- connect card */
 .connect-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.connect-state { display: flex; align-items: center; gap: 8px; flex: 1 1 180px; min-width: 0; }
+.connect-state { display: flex; align-items: center; gap: 8px; flex: 1 1 230px; min-width: 0; }
 .connect-state b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--faint); flex: none; }
 .dot.on { background: var(--good); box-shadow: 0 0 0 4px rgba(76, 195, 138, .18); }

@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+# personal exports and local logs never belong in the repo
+glo-stats-*.json
+glo-stats-*.csv
+logs/
