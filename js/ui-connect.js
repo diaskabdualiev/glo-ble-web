@@ -1,4 +1,4 @@
-// Header buttons, demo banner, connect card, device tabs and the period switch.
+// Header buttons, connect card, device tabs and the period switch.
 
 import { $, html, raw, setHTML } from './dom.js';
 import { t, getLang } from './i18n.js';
@@ -8,14 +8,8 @@ import { S, devicesList, ALL_MINE, recordsOf } from './state.js';
 import { PERIODS } from './stats.js';
 
 export function renderTop() {
-  const demo = $('btnDemo');
-  demo.textContent = S.demo ? t('menu.demoExit') : t('menu.demo');
-  demo.classList.toggle('on', S.demo);
   $('btnLang').textContent = t('lang.switch');
   $('btnLang').setAttribute('aria-label', getLang() === 'ru' ? 'Switch to English' : 'Переключить на русский');
-  const banner = $('demoBanner');
-  banner.hidden = !S.demo;
-  if (S.demo) setHTML(banner, html`<span>${t('demo.banner')}</span>`);
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
   $('footPrivacy').textContent = t('footer.privacy');
   $('footDisclaimer').textContent = t('footer.disclaimer');
@@ -40,7 +34,7 @@ export function renderConnect() {
   const canBle = bluetoothAvailable() && secure() && !S.demo;
   const actions = [];
   if (S.demo) {
-    actions.push(html`<button type="button" class="btn" data-action="demo">${t('menu.demoExit')}</button>`);
+    // sample data for screenshots/tests only (?demo=1): no connect buttons
   } else if (connected && !link.demo) {
     actions.push(html`<button type="button" class="btn" data-action="disconnect">${t('connect.disconnect')}</button>`);
     actions.push(html`<button type="button" class="btn" data-action="connect" ${canBle ? '' : 'disabled'}>${t('connect.another')}</button>`);

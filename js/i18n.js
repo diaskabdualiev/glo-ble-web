@@ -28,7 +28,7 @@ const ru = {
   'connect.lockWarn': 'Осторожно: <b>3 быстрых нажатия</b> блокируют glo. Снимается ещё тремя нажатиями.',
   'connect.unsupported': 'Этот браузер не умеет Web Bluetooth. Открой сайт в Chrome или Edge на Android, Windows, macOS или Linux; на iPhone — в браузере Bluefy. Safari и Firefox не подходят. Демо работает везде.',
   'connect.insecure': 'Web Bluetooth работает только по HTTPS или на localhost.',
-  'connect.empty': 'Устройств пока нет. Подключи glo или открой демо, чтобы посмотреть, как это выглядит.',
+  'connect.empty': 'Устройств пока нет. Подключи glo, чтобы увидеть статистику.',
   'connect.penHint': 'Это glo из двух частей: записи приходят, только когда ручка вставлена в кейс. Вставь ручку — синхронизация начнётся сама.',
   'connect.penIn': 'Ручка в кейсе — получаю записи.',
 
@@ -378,7 +378,7 @@ const en = {
   'connect.lockWarn': 'Careful: <b>3 quick presses</b> lock the glo. Three more presses unlock it.',
   'connect.unsupported': 'This browser has no Web Bluetooth. Use Chrome or Edge on Android, Windows, macOS or Linux; on iPhone use the Bluefy browser. Safari and Firefox will not work. The demo works everywhere.',
   'connect.insecure': 'Web Bluetooth only works over HTTPS or on localhost.',
-  'connect.empty': 'No devices yet. Connect a glo or open the demo to see what it looks like.',
+  'connect.empty': 'No devices yet. Connect a glo to see your stats.',
   'connect.penHint': 'This is a two-piece glo: records only arrive while the pen is in the case. Insert the pen and the sync starts by itself.',
   'connect.penIn': 'Pen is in the case — receiving records.',
 

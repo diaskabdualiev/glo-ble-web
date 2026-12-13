@@ -1,5 +1,5 @@
 // Entry point: wires state, Bluetooth, demo and all cards together.
-// URL options: ?demo=1 opens the demo, ?lang=en|ru picks the language.
+// URL options: ?lang=en|ru picks the language; ?demo=1 loads synthetic sample data (screenshots and tests only, not in the UI).
 
 import { $ } from './dom.js';
 import * as I from './i18n.js';

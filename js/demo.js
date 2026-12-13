@@ -22,7 +22,7 @@ const gauss = (r) => {
   return u - 3; // ~N(0, 0.7)
 };
 
-export const DEMO_SERIAL = 'DEMO000000000001';
+export const DEMO_SERIAL = 'SAMPLE0000000001';
 
 /**
  * Generate sessions ending at `now`.
@@ -76,7 +76,7 @@ export function generateDemo({ now = Date.now(), days = 150, seed = 20261212 } =
   const lastErrorAt = records.filter((x) => x.exit === 103).at(-1)?.real ?? now - 5 * 864e5;
   const device = {
     serial: DEMO_SERIAL,
-    name: 'glo Hilo DEMO',
+    name: 'glo APEX',
     family: '0205',
     fw: '5.0.2',
     board: 6,
@@ -111,7 +111,7 @@ export class FakeLink {
   constructor(family = '0205') {
     this.family = family;
     this.demo = true;
-    this.name = 'glo Hilo DEMO';
+    this.name = 'glo APEX';
     this.s = { clockOffset: 0, led: 100, haptic: 100, buzzer: 1, locked: 0, eos: 1, findUntil: 0 };
   }
 

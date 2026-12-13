@@ -96,7 +96,7 @@ test('demo: synthetic data and an imaginary glo that obeys the same write rules'
   const g = generateDemo({ now: Date.UTC(2026, 5, 1, 12) });
   assert.ok(g.records.length > 1000);
   assert.ok(g.records.every((r) => r.real <= Date.UTC(2026, 5, 1, 12)));
-  assert.match(g.device.serial, /^DEMO/);
+  assert.match(g.device.serial, /^SAMPLE/);
   const link = new FakeLink('0205');
   await assert.rejects(link.write(P.CHAR.records, Uint8Array.of(0xff, 0xff, 0xff, 0xfd)), /refused/);
   await assert.rejects(link.write(P.CHAR.reset, Uint8Array.of(1)), /refused/);

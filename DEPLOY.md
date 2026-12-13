@@ -32,7 +32,7 @@ The `.nojekyll` file makes Pages serve the files as they are.
 
 ## 4. Check
 
-- Open the URL in Chrome on Android → **Demo** → charts appear.
+- Open the URL in Chrome on Android → connect your glo → charts appear.
 - The **Actions** tab shows the `test` workflow passing (`node --test test/`).
 - Optional: About → Website → paste the Pages URL; Topics: `web-bluetooth`, `ble`,
   `reverse-engineering`, `pwa`.

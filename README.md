@@ -8,7 +8,7 @@ the official app can change.
 
 No app, no account, no server. Everything stays in your browser.
 
-**Open it:** https://diaskabdualiev.github.io/glo-ble-web/ — the **Demo** button shows it with made-up data.
+**Open it:** https://diaskabdualiev.github.io/glo-ble-web/
 
 [Русская версия ниже](#по-русски)
 
@@ -18,7 +18,7 @@ No app, no account, no server. Everything stays in your browser.
 
 ![Desktop, week view](docs/screenshots/desktop-en.png)
 
-*All screenshots use the built-in demo: synthetic data, no real person.*
+*Screenshots use synthetic sample data, not a real person's.*
 
 ## Why
 
@@ -69,7 +69,7 @@ and is covered by unit tests, but has not been seen on real hardware. Reports ar
 | iPhone / iPad | only in the **Bluefy** browser (Safari has no Web Bluetooth) |
 | Safari, Firefox (any platform) | no Web Bluetooth |
 
-The demo works everywhere. The page can be installed as an app (PWA) and works offline.
+The page can be installed as an app (PWA) and works offline.
 
 ## Privacy
 
